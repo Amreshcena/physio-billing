@@ -1,0 +1,24 @@
+{
+  "short_name": "JM Physio",
+  "name": "JM Physiotherapy Billing App",
+  "description": "Billing management app for JM Physiotherapy Home Care",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#095f5f",
+  "background_color": "#f4fafa",
+  "orientation": "portrait-primary"
+}
