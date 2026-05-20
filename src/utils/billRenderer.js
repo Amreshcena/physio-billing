@@ -1,7 +1,7 @@
 // ── BILL HTML RENDERER ──
 // Generates print-ready HTML strings for daily receipts and monthly invoices
 
-import { fmtDate, fmtShort, dayName, monthKey, toWords, pad, MONTHS } from './helpers';
+import { fmtDate, fmtShort, dayName, monthKey, toWords, pad } from './helpers';
 
 export function renderDailyBillHTML(bill, settings, allBills = []) {
   const s = settings;

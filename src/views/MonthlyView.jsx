@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect } from 'react';
-import { monthKey, pad } from '../utils/helpers';
+import { monthKey } from '../utils/helpers';
 import { renderMonthlyBillHTML, printHTML } from '../utils/billRenderer';
 
 export default function MonthlyView({ bills, settings }) {
