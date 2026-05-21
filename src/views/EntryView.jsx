@@ -177,7 +177,7 @@ export default function EntryView({ settings, patients, bills, onBillSaved, show
           <div className="form-grid" style={{ marginBottom: 16 }}>
             <div className="form-group">
               <label>Patient Name *</label>
-              <input type="text" value={patient} onChange={e => setPatient(e.target.value)} placeholder="e.g. MANIKANDAN S" />
+              <input type="text" value={patient} onChange={e => setPatient(e.target.value)} placeholder="e.g. John" />
             </div>
             <div className="form-group">
               <label>Age / Gender</label>
@@ -224,7 +224,7 @@ export default function EntryView({ settings, patients, bills, onBillSaved, show
           <div className="form-divider" />
           <div className="form-group" style={{ maxWidth: 320, marginLeft: 'auto' }}>
             <label>Footer Note (optional)</label>
-            <textarea value={footer} onChange={e => setFooter(e.target.value)} placeholder="e.g. This receipt is issued for post-hospitalization physiotherapy services…" />
+            <textarea value={footer} onChange={e => setFooter(e.target.value)} placeholder="e.g. This receipt is issued for physiotherapy services…" />
           </div>
 
           <div style={{ display: 'flex', gap: 12, justifyContent: 'flex-end', marginTop: 20, flexWrap: 'wrap' }}>

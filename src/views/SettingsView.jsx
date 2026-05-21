@@ -215,7 +215,7 @@ export default function SettingsView({ settings, patients, onSettingsSaved, onPa
             }
           </div>
           <div className="form-grid" style={{ marginBottom: 12 }}>
-            <div className="form-group"><label>Patient Name</label><input type="text" value={npName} onChange={e => setNpName(e.target.value)} placeholder="MANIKANDAN S" /></div>
+            <div className="form-group"><label>Patient Name</label><input type="text" value={npName} onChange={e => setNpName(e.target.value)} placeholder="John" /></div>
             <div className="form-group"><label>Age / Gender</label><input type="text" value={npAge} onChange={e => setNpAge(e.target.value)} placeholder="50 Yrs / Male" /></div>
             <div className="form-group full"><label>Diagnosis</label><input type="text" value={npDiag} onChange={e => setNpDiag(e.target.value)} placeholder="Post CVA Rehabilitation" /></div>
             <div className="form-group"><label>Policy No.</label><input type="text" value={npPolicy} onChange={e => setNpPolicy(e.target.value)} placeholder="Optional" /></div>

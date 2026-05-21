@@ -18,7 +18,7 @@ export const DEFAULT_SETTINGS = {
   subdesc:  'Post-CVA Neuro Physiotherapy & Rehabilitation – Home Care Visit',
   duration: '45 Min',
   rate:     500,
-  footer:   "This receipt is issued for post-hospitalization physiotherapy services at patient's residence.",
+  footer:   "This receipt is issued for physiotherapy services at patient's residence.",
 };
 
 // ── BILLS ──
